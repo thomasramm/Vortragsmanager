@@ -1,8 +1,8 @@
 2026-12-25
 
-# Vortragsmanager DeLuxe 2.0 ist da!
+# Vortragsmanager DeLuxe 2.0 ist als Beta verfügbar!
 
-Bitte teste die neue Version und schreib mir, was dir gefällt, was dir fehlt oder wo du auf Schwierigkeiten stößt.
+Ich würde mich freuen, wenn du die Beta-Version ausprobierst und mir erzählst, wie sie dir gefällt. Sie ist noch in Entwicklung, deshalb helfen mir auch Hinweise auf Fehler oder fehlende Funktionen.
 
 [Vortragsmanager DeLuxe 2.0 im Microsoft Store öffnen](https://www.microsoft.com/store/apps/9P4KDZMNR8DF)
 

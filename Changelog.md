@@ -1,4 +1,8 @@
-### Version 1.3.48 (10.11.2027) ###
+### Version 1.3.49 (25.12.2026) ###
+* Beim Programmstart zeigt der Vortragsmanager neue Nachrichten in einem Fenster an. Die erste Nachricht stellt die Beta von Vortragsmanager DeLuxe 2.0 vor und verlinkt auf den Microsoft Store und eine Umfrage zur Plattformwahl.
+* Mit „Nicht mehr anzeigen“ blendest du die aktuelle Nachricht bei künftigen Programmstarts aus. Sobald eine neue Nachricht vorliegt, erscheint das Fenster wieder.
+
+### Version 1.3.48 (10.11.2026) ###
 * Geänderte Vortragsthemen: 57, 63, 103, 112, 122, 123, 130, 131 und 166
 * Die Berechnungsmöglichkeit der Entfernungen zwischen den Versammlungen wurde entfernt. 
   Die Berechnung wurde seit Jahren von keinem Benutzer mehr benutzt. 
