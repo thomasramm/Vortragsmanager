@@ -473,6 +473,7 @@ namespace Vortragsmanager.Module
         private static void ReadParameter(SQLiteConnection db)
         {
             Log.Info(nameof(ReadParameter));
+            DataContainer.ConfirmedNewsDate = null;
             using (var cmd = new SQLiteCommand("SELECT Name, Wert FROM Parameter", db))
             {
                 SQLiteDataReader rdr = cmd.ExecuteReader();
@@ -484,6 +485,10 @@ namespace Vortragsmanager.Module
 
                     switch (key)
                     {
+                        case "ConfirmedNewsDate":
+                            DataContainer.ConfirmedNewsDate = value;
+                            break;
+
                         case "Version":
                             DataContainer.Version = int.Parse(value, Helper.Helper.German);
                             break;
@@ -1326,6 +1331,13 @@ namespace Vortragsmanager.Module
             cmd.Parameters[0].Value = "Version";
             cmd.Parameters[1].Value = DataContainer.Version;
             cmd.ExecuteNonQuery();
+
+            if (!string.IsNullOrEmpty(DataContainer.ConfirmedNewsDate))
+            {
+                cmd.Parameters[0].Value = "ConfirmedNewsDate";
+                cmd.Parameters[1].Value = DataContainer.ConfirmedNewsDate;
+                cmd.ExecuteNonQuery();
+            }
 
             cmd.Parameters[0].Value = "IsInitialized";
             cmd.Parameters[1].Value = DataContainer.IsInitialized;
