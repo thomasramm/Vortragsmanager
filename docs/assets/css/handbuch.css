@@ -1,0 +1,48 @@
+* { box-sizing: border-box }
+body { margin: 0; font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #494e52; background: white }
+.wrap { max-width: 1320px; margin: auto; padding: 0 3% }
+a { color: #28768b; text-underline-offset: .15em }
+a:hover { color: #153f4a }
+.skip { position: absolute; left: -100vw }
+.skip:focus { left: 1em; background: white; padding: .5em }
+header { border-bottom: 1px solid #eee }
+.masthead, .brand, header nav { display: flex; align-items: center; flex-wrap: wrap }
+.masthead { justify-content: space-between; gap: 1em; padding-block: 1em }
+.brand { font-weight: 700; gap: .7em; line-height: 1.3 }
+.brand small { display: block; font-size: .73em }
+header nav { gap: .3em 1.6em }
+header a, aside a, footer a { color: inherit; text-decoration: none }
+header a:hover, aside a:hover, footer a:hover { text-decoration: underline }
+.layout { display: grid; grid-template-columns: 235px minmax(0, 860px); gap: 5%; margin-block: 2em 4em }
+aside { font-size: .86em }
+summary { cursor: pointer; font-weight: bold }
+aside a { display: block; padding: .16em .5em }
+aside .group { border-bottom: 1px solid #eee; font-weight: bold; text-transform: uppercase; margin: .8em 0 .25em; padding-left: 0 }
+aside [aria-current] { font-weight: bold; color: #216278 }
+h1,h2,h3,h4 { line-height: 1.23; margin: 1.5em 0 .6em; scroll-margin-top: 1em }
+h1 { font-size: 1.65em }
+article > h1:first-child { margin-top: 0 }
+h2 { font-size: 1.35em; padding-bottom: .35em; border-bottom: 1px solid #eee }
+article { overflow-wrap: anywhere; display: flow-root }
+article img { max-width: 100%; height: auto }
+.align-right { float: right; max-width: 48%; margin: 0 0 1em 1em }
+.btn { display: inline-block; font-size: .82em; font-weight: bold; background: #50575c; border-radius: 4px; padding: .4em 1em; color: white; text-decoration: none }
+.btn--inverse { background: white; color: #494e52; border: 1px solid #aaa }
+.btn:hover { background: #303538; color: white }
+#suche { font-size: .85em; margin-bottom: 1.6em }
+#suche label { font-weight: 600 }
+input { font: inherit; width: min(100%, 22em); margin-left: .5em; border: 1px solid #bbb; border-radius: 4px; padding: .3em .6em }
+#suche p:empty, #suche ul:not(:has(li:not([hidden]))) { display: none }
+footer { background: #f2f3f3; font-size: .88em; padding-block: 2em }
+footer a { margin-right: 1em }
+footer small { display: block; margin-top: .8em }
+@media (max-width: 800px) {
+  body { font-size: 16px }
+  .wrap { padding-inline: 5% }
+  header nav { font-size: .92em; gap: .5em 1em }
+  .layout { display: block; margin-top: 1em }
+  aside { font-size: 1em; margin-bottom: 1em }
+  input { display: block; width: 100%; margin: .4em 0 0 }
+  .align-right { float: none; max-width: 100%; margin: 0 }
+}
+@media print { header, aside, footer, #suche, .btn { display: none } .layout { display: block } }

@@ -1,4 +1,10 @@
-﻿Bei Fragen wendet euch bitte per Mail an: vortragsmanager@thomas-ramm.de.  
+---
+title: "Kontakt"
+permalink: /Kontakt/
+---
+
+Bei Fragen schreib mir bitte an [vortragsmanager@thomas-ramm.de](mailto:vortragsmanager@thomas-ramm.de).
+
 Bitte seht von Telefonanrufen ab und habt Verständnis dafür das die Beantwortung von Mails auch mal ein paar Tage dauern kann,
 ich habe schließlich noch ein Leben jenseits der Programmierung.
 
@@ -17,16 +23,5 @@ Es werden keine Daten in das Internet übertragen, lediglich bei der Berchnungen
 Lediglich im Microsoft Store werden von Microsoft Informationen gespeichert (auf die ich aber keinen Zugriff habe, siehe dazu die Datenschutzrichtlinen des Microsoft Store).
 
 ## Links
-<table>
-<tr><td>
-<a href="https://www.github.com/ThomasRamm" class="btn">
-  <i class="fab fa-fw fa-github" aria-hidden="true"></i>
-  <span> GitHub</span>
-</a>
-</td></tr><tr><td>
-<a href="mailto:vortragsmanager@thomas-ramm.de" class="btn">
-  <i class="fas fa-fw fa-envelope" aria-hidden="true"></i>
-  <span> Mail</span>
-</a>
-</td></tr>
-</table>
+
+[GitHub](https://github.com/thomasramm){: .btn} [Mail](mailto:vortragsmanager@thomas-ramm.de){: .btn}

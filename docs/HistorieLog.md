@@ -1,12 +1,13 @@
 ---
 title: "Historie > Aktivitäten"
+permalink: /HistorieLog/
 ---
 
 Hier kann man sehen wann man bestimmte Vorgänge im Programm vorgenommen hat. 
 Es werden nicht alle Aktivitäten gespeichert, sondern lediglich Aktionen bei denen dein Plan oder die Einladungen deiner Redner geändert werden, 
 oder eine Kommunikation mit anderen statt findet.
 
-![Aktivitäten](images/HistorieAktivitaeten.png)
+![Aktivitäten]({{ '/images/HistorieAktivitaeten.png' | relative_url }})
 
 ## Filter
 
@@ -62,4 +63,4 @@ Jeder der 4 Informationen verfügt über eine "Mouse-Over" Funktion. Wenn du mit
 * Mailsymbol: Den Inhalt von Mails der generiert wurde, sofern bei der Aktivität Mails generiert werden.
 
 
-[zurück](HistorieSicherung.md){: .btn .btn--inverse}  [weiter](Konzept.md){: .btn .btn--inverse}
+[zurück]({{ '/HistorieSicherung/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/Konzept/' | relative_url }}){: .btn .btn--inverse}

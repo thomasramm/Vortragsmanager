@@ -1,5 +1,6 @@
 ---
 title: "Verwaltung > Vorlagen"
+permalink: /VerwaltungVorlagen/
 ---
 
 Hier werden die Inhalte verwaltet die durch das Programm zum generieren der individuellen Mails benutzt werden. Jede Mailvorlage besteht aus zwei Bereichen:
@@ -7,7 +8,7 @@ Hier werden die Inhalte verwaltet die durch das Programm zum generieren der indi
 * Den Platzhaltern die im Mailtext eingefügt werden.
 Platzhalter werden im Mailtext durch {} -Klammern gekennzeichnet.
 
-![Vorlagen](images/VerwaltungVorlagen.png)
+![Vorlagen]({{ '/images/VerwaltungVorlagen.png' | relative_url }})
 
 Vorlagen Übersicht
 :   Hier kannst du alle Verfügbaren vorlagen sehen und auswählen. Die Namen sind hoffentlich selbsterklärend.
@@ -30,4 +31,4 @@ Zurücksetzen
 Abbrechen
 :   Die aktuellen Bearbeitungen der Vorlage werden wieder gelöscht und der zuletzt gespeicherte Inhalt wieder hergestellt.
 
-[zurück](VerwaltungVortragsthemen.md){: .btn .btn--inverse} [weiter](Einstellungen.md){: .btn .btn--inverse}
+[zurück]({{ '/VerwaltungVortragsthemen/' | relative_url }}){: .btn .btn--inverse} [weiter]({{ '/Einstellungen/' | relative_url }}){: .btn .btn--inverse}

@@ -1,5 +1,6 @@
 ---
 title: "Verwaltung > Redner"
+permalink: /VerwaltungRedner/
 ---
 
 Im Bereich Redner werden alle Informationen zu den Rednern und ihren Vorträgen gepflegt. 
@@ -9,7 +10,7 @@ Im Bereich Redner werden alle Informationen zu den Rednern und ihren Vorträgen 
 * [Vorträge](#vorträge)
 * [Kalender](#kalender)
 
-![Redner](images/VerwaltungRedner.png)
+![Redner]({{ '/images/VerwaltungRedner.png' | relative_url }})
 
 ## Suche
 
@@ -63,4 +64,4 @@ Hier werden alle Gebuchten Termine angezeigt:
 * Geblockte Termine (Braun, Abhängig vom eingestellten Terminabstand, alle Wochen um einen Vortrag sind geblockt).
 * Abwesenheiten (Blau, z.B. Urlaub, Nicht Verfügbar). Abwesenheiten werden durch einfaches Klicken auf die Woche gesetzt und auch wieder entfernt.  
 
-[zurück](VerwaltungVersammlungen.md){: .btn .btn--inverse}  [weiter](VerwaltungVortragsthemen.md){: .btn .btn--inverse}
+[zurück]({{ '/VerwaltungVersammlungen/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/VerwaltungVortragsthemen/' | relative_url }}){: .btn .btn--inverse}

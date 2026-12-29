@@ -1,10 +1,11 @@
 ---
 title: "Meine Redner > Rednereinladungen"
+permalink: /MeineRednerRednereinladungen/
 ---
 
 Eine Liste aller Einladungen meiner Redner. Diese Liste kann hier gefiltert bearbeitet und ausgegeben werden.
 
-![Oberfläche](images/MeineRednerRednereinladungen.png)
+![Oberfläche]({{ '/images/MeineRednerRednereinladungen.png' | relative_url }})
 
 ## Filter
 
@@ -33,10 +34,10 @@ Der größte Bereich des Fensters zeigt die Liste aller Einladungen deiner Redne
 
 wählst du einen Vortrag aus, kannst du über den Button unten links den Vortrag wieder absagen. Es wird eine entsprechende Mail generiert und angezeigt.
 
-Das verändern einzelner Parameter, wie z.B. des Vortragsthema ist nicht möglich. Hier musst du zuerst die Einladung löschen und dann über den Menüpunkt [Neue Externe Anfrage](MeineRednerNeueAnfrage.md) neu einstellen.
+Das verändern einzelner Parameter, wie z.B. des Vortragsthema ist nicht möglich. Hier musst du zuerst die Einladung löschen und dann über den Menüpunkt [Neue Externe Anfrage]({{ '/MeineRednerNeueAnfrage/' | relative_url }}) neu einstellen.
 
 ## Ausgeben
 
 Möchtest du eine Info Mail mit allen ausstehenden Vorträgen an einen oder mehrere Redner versenden, kannst du die Funktion unten rechts benutzen: "Liste senden". Es wird immer die gesamte Liste versendet die angezeigt wird, über die Filterfunktion im linken Fensterbereich kannst du sie dir aber individuell zusammenstellen.
 
-[zurück](MeineRedner.md){: .btn .btn--inverse}  [weiter](MeineRednerNeueAnfrage.md){: .btn .btn--inverse}
+[zurück]({{ '/MeineRedner/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/MeineRednerNeueAnfrage/' | relative_url }}){: .btn .btn--inverse}

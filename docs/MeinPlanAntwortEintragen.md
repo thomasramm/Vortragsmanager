@@ -1,10 +1,11 @@
 ---
 title: "Mein Plan > Antwort Eintragen"
+permalink: /MeinPlanAntwortEintragen/
 ---
 
 Hier werden dir alle offenen Anfragen angezeigt.
 
-![Icon](images/MeinPlanAntwortEintragen.png)
+![Icon]({{ '/images/MeinPlanAntwortEintragen.png' | relative_url }})
 
 In diesem Beispiel gibt es eine nicht beantwortete Anfrage:
  
@@ -22,4 +23,4 @@ Außerdem hast du hier die Möglichkeit den Original-Mailtext der generiert wurd
 
 Dieser Dialog kann auch über "Kalender" aufgerufen werden. Wählt man hier eine offene Anfrage und dann über das Kontextmenü "bearbeiten" aus, wird der gleiche Dialog geöffnet, aber nur die relevante Anfrage angezeigt.
 
-[zurück](MeinPlanRednerSuchen.md){: .btn .btn--inverse}  [weiter](MeinPlanVorsitzUndLeser.md){: .btn .btn--inverse}
+[zurück]({{ '/MeinPlanRednerSuchen/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/MeinPlanVorsitzUndLeser/' | relative_url }}){: .btn .btn--inverse}

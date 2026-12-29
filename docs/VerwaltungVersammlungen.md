@@ -1,5 +1,6 @@
 ---
 title: "Verwaltung > Versammlungen"
+permalink: /VerwaltungVersammlungen/
 ---
 
 Im Bereich Versammlungen werden Informationen zu den Versammlungen gepflegt, aus denen du Redner einladen möchtest:
@@ -7,7 +8,7 @@ Im Bereich Versammlungen werden Informationen zu den Versammlungen gepflegt, aus
 * [Versammlungen](#versammlung)
 * [Koordinatoren](#koordinator)
 
-![Versammlungen](images/VerwaltungVersammlung.png)
+![Versammlungen]({{ '/images/VerwaltungVersammlung.png' | relative_url }})
 
 Öffnest du diesen Bereich werden dir alle angelegten Versammlungen mit dem Namen des Koordinator angezeigt.
 
@@ -19,7 +20,7 @@ Klickst du auf das grüne + -Zeichen, oder auf eine Versammlung, wird diese Vers
 
 ## Versammlung
 
-![Versammlung](images/VerwaltungVersammlung2.png)
+![Versammlung]({{ '/images/VerwaltungVersammlung2.png' | relative_url }})
 
 Im linken Bereich werden allgemeine Versammlungsdaten angezeigt, 
 im Rechten Bereich die Redner die zu der Versammlung angelegt wurden.
@@ -49,7 +50,7 @@ Zuteilungen der Vergangenheit werden dann abgeändert, der Vortrag bleibt weiter
 
 ### Rednerliste
 
-Die Redner können auch direkt über das Hauptmenü [Redner](VerwaltungRedner.md) angezeigt und aufgerufen werden.
+Die Redner können auch direkt über das Hauptmenü [Redner]({{ '/VerwaltungRedner/' | relative_url }}) angezeigt und aufgerufen werden.
 
 Im rechten Bereich werden die angelegten Redner angezeigt. Dargestellt werden folgende Informationen:
 
@@ -60,4 +61,4 @@ Im rechten Bereich werden die angelegten Redner angezeigt. Dargestellt werden fo
 Klickt man auf einen Redner, oder klickt auf die Schaltfläche "Neuen Redner anlegen" wechselt das Programm zu der Kachel "Redner" in der die Informationen zum Redner bearbeitet werden können.
 
 
-[zurück](Verwaltung.md){: .btn .btn--inverse}  [weiter](VerwaltungRedner.md){: .btn .btn--inverse}
+[zurück]({{ '/Verwaltung/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/VerwaltungRedner/' | relative_url }}){: .btn .btn--inverse}

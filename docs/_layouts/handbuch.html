@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} | {{ site.title | escape }}</title>
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/handbuch.css' | relative_url }}">
+  <script defer src="{{ '/assets/suche.js' | relative_url }}"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/images/Logo.png' | relative_url }}" alt="" height="44">
+        <span>{{ site.title | escape }}<small>Version {{ site.version }}</small></span>
+      </a>
+      <nav aria-label="Hauptmenü">{% include hauptmenue.html %}</nav>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <aside>
+      <details open>
+        <summary>Inhaltsverzeichnis</summary>
+        <nav aria-label="Kapitel">{% include navigation.html %}</nav>
+      </details>
+    </aside>
+    <main id="inhalt">
+      <section id="suche" hidden>
+        <label for="begriff">Handbuch durchsuchen</label>
+        <input type="search" id="begriff" autocomplete="off">
+        <p role="status"></p>
+        <ul>{% include suchindex.html %}</ul>
+      </section>
+      <article>
+        <h1>{{ page.title | escape }}</h1>
+        {{ content }}
+      </article>
+    </main>
+  </div>
+  <footer><div class="wrap">
+    <a href="{{ '/Kontakt/' | relative_url }}">Kontakt</a>
+    <a href="{{ '/Kontakt/' | relative_url }}#datenschutz">Datenschutz</a>
+    <a href="https://github.com/thomasramm/Vortragsmanager">GitHub</a>
+    <small>© Thomas Ramm</small>
+  </div></footer>
+</body>
+</html>

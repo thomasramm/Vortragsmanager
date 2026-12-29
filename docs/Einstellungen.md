@@ -1,5 +1,6 @@
 ---
 title: "Einstellungen"
+permalink: /Einstellungen/
 ---
 
 Dieser Bereich besteht aus 4 Unterbereichen:
@@ -11,26 +12,26 @@ Dieser Bereich besteht aus 4 Unterbereichen:
 
 # Datei
 
-![Datei](images/EinstellungenDatei.png)
+![Datei]({{ '/images/EinstellungenDatei.png' | relative_url }})
 
 Hier kann der Pfad zur Programmmanager-Datei geändert oder auch eine vorher gesicherte Datei geöffnet werden.
 
 Ist die Option "Sicherungskopie bei jedem Speichern anlegen" aktiviert, werden während des arbeiten mit dem Vortragsmanager regelmäßig kopien der Datendatei angelegt, so dass man bei einem Fehler einfach eine ältere Version der Datei öffnen kann. 
-Für das Wiederherstellen dieser Sicherungen, sieh unter [Historie -> Sicherung](HistorieSicherung.md) nach
+Für das Wiederherstellen dieser Sicherungen, sieh unter [Historie -> Sicherung]({{ '/HistorieSicherung/' | relative_url }}) nach
 
 # Aussehen
 
-![Aussehen](images/EinstellungenAussehen.png)
+![Aussehen]({{ '/images/EinstellungenAussehen.png' | relative_url }})
 
 ### App-Design
 Hier kannst du die Farbeinstellung des Programm ändern:
 * Dunkel: Das klassische Programmaussehen mit Schwarzem Hintergrund und Orangen Elementen.
 * Hell: Ein weißer Programmhintergrund mit Blauen Elementen
 
-![Design Hell](images/EinstellungenAussehenHell.png)
+![Design Hell]({{ '/images/EinstellungenAussehenHell.png' | relative_url }})
 
 ### Aktivitätsbuttons
-im Bereich [Mein Plan](MeinPlanKalender.md) werden im Kalender kleine Buttons angezeigt, über die Aktionen durchgeführt werden können (Alternativ mit der rechten Maustaste auf ein Element klicken).
+im Bereich [Mein Plan]({{ '/MeinPlanKalender/' | relative_url }}) werden im Kalender kleine Buttons angezeigt, über die Aktionen durchgeführt werden können (Alternativ mit der rechten Maustaste auf ein Element klicken).
 
 ### Zusammenkunftszeiten
 Hier legst du den Wochentag deiner eigenen Versammlung fest. Dies Verändert die Datumsanzeige deiner Planungen auf den jeweiligen Tag.
@@ -57,7 +58,7 @@ Maximal sind 53 Ausgabewochen möglich (= 1 Jahr)
 
 # Programmverhalten
 
-![Aussehen](images/EinstellungenProgramm.png)
+![Aussehen]({{ '/images/EinstellungenProgramm.png' | relative_url }})
 
 ## Änderungen
 
@@ -75,21 +76,19 @@ Im Ordner wird noch angegeben in welchem Ordner die Dateien abgelegt werden soll
 ## Listenausgabe
 
 Optionen für die Ausgabe der Listen können hier eingestellt werden. 
-Diese Optionen sind auch im Menüpunkt [Liste ausgeben](ListeAusgeben.md) verfügbar.
+Diese Optionen sind auch im Menüpunkt [Liste ausgeben]({{ '/ListeAusgeben/' | relative_url }}) verfügbar.
 
 # Aktionen
 
-![Aktionen](images/EinstellungenAktion.png)
+![Aktionen]({{ '/images/EinstellungenAktion.png' | relative_url }})
 
 ## Import von Rednerlisten
 
 Als ersten Test zum vereinfachten Datenaustausch ist hier die Möglichkeit eingebaut, Rednerlisten im Excelformat zu importieren.
-
-UNDER CONSTRUCTION
 
 ## Mail an Koordinatoren
 
 Musst du mal eine Rundmail an mehrere Koordinatoren schreiben, kannst du die Liste aller Mail-Adressen hier abrufen. 
 Du kannst entweder alle Koordinatoren deines Kreises, oder alle Koordinatoren im Umkreis von XX km anschreiben.
 
-[zurück](VerwaltungVorlagen.md){: .btn .btn--inverse}  [weiter](Historie.md){: .btn .btn--inverse}
+[zurück]({{ '/VerwaltungVorlagen/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/Historie/' | relative_url }}){: .btn .btn--inverse}

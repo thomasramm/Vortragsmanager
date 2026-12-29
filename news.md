@@ -2,26 +2,34 @@
 
 # Vortragsmanager DeLuxe 2.0 ist als Beta verfügbar!
 
-Ich würde mich freuen, wenn du die Beta-Version ausprobierst und mir erzählst, wie sie dir gefällt. Sie ist noch in Entwicklung, deshalb helfen mir auch Hinweise auf Fehler oder fehlende Funktionen.
+Den Vortragsmanager gibt es in Zukunft nicht nur für Windows sondern auch für folgende Geräte:
+* Android Tablet (Android)
+* Android Handy (Android)
+* Apple iPad (iPadOS)
+* Apple iPhone (iOS)
+* Apple Mac (macOS)
 
-[Vortragsmanager DeLuxe 2.0 im Microsoft Store öffnen](https://www.microsoft.com/store/apps/9P4KDZMNR8DF)
+Ich würde mich freuen, wenn du die Beta-Version ausprobierst und mir diesbezüglich eine Rückmeldung gibst. 
+Sie ist noch in Entwicklung, deshalb helfen mir auch Hinweise auf Fehler oder fehlende Funktionen.
+
+Vortragsmanager DeLuxe 2.0 für Windows im  [Microsoft Store](https://www.microsoft.com/store/apps/9P4KDZMNR8DF)
+
+Vortragsmanager DeLuxe 2.0 für Android im [Play Store]() (demnächst)
+
+Vortragsmanager DeLuxe 2.0 auf Apple [per TestFlight](https://testflight.apple.com/join/XWGmX7Dp)
 
 ## Beide Versionen parallel nutzen
 
 Du kannst mit dem bisherigen Vortragsmanager weiterarbeiten und die neue Version in Ruhe ausprobieren. Änderungen aus der bisherigen Version kannst du jederzeit in Version 2.0 übernehmen.
 
-**Wichtig:** Änderungen aus Version 2.0 lassen sich nicht in die bisherige Version zurückspielen.
+**Wichtig:** Änderungen aus Version 2.0 lassen sich nicht in die bisherige Version 1.3 zurückspielen.
 
-## Welche Geräte nutzt du?
+## Mehrere Geräte nutzen
 
-Version 2.0 läuft auf Windows, Android und iOS. Du kannst deine Daten zwischen deinen Geräten synchronisieren.
-
-Auf welchen Plattformen möchtest du den Vortragsmanager nutzen? Bitte wähle in der Umfrage alle Plattformen aus, die für dich infrage kommen. Die Veröffentlichung für iOS ist mit Kosten verbunden. Deine Rückmeldung hilft mir einzuschätzen, ob sich die Veröffentlichung für iPhone und iPad lohnt.
-
-[An der anonymen Umfrage teilnehmen](https://forms.gle/qfhkXJtpY99kYA7j7)
+Version 2.0 läuft auf Windows 10 + 11, Android, iPadOS, iOS und macOS. Du kannst deine Daten zwischen all diesen Geräten synchronisieren.
 
 [Feedback zur neuen Version per E-Mail senden](mailto:vortragsmanager@thomas-ramm.de)
 
 Vielen Dank für deine Unterstützung!
 
-Thomas Ramm
+Thomas

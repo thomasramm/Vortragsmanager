@@ -1,11 +1,12 @@
-﻿---
+---
 title: "Historie > Sicherung"
+permalink: /HistorieSicherung/
 ---
 
 In regelmäßigen Abständen werden Sicherungskopien deiner Planung erstellt und hier angezeigt. 
 Du kannst die Sicherungen benutzen um versehentliche Änderungen deiner Planung Rückgängig zu machen.
 
-![Sicherungen](images/HistorieSicherungen.png)
+![Sicherungen]({{ '/images/HistorieSicherungen.png' | relative_url }})
 
 Im Hauptbereich des Fensters siehst du alle verfügbaren Sicherungen.
 Der Eintrag für jede Sicherung ist folgendermaßen aufgebaut:
@@ -40,4 +41,4 @@ Die Sicherungen werden in einem Archiv (zip-Datei) im AppData/Local Ordner gesic
 Du findest den Ordner, indem du im Windows Explorer als Pfad %LOCALAPPDATA% eingibtst. Suche von dort aus nach dem Ordner "Vortragsmanager DeLuxe", 
 dort liegt die Datei backup.zip
 
-[zurück](Historie.md){: .btn .btn--inverse} [weiter](HistorieLog.md){: .btn .btn--inverse}
+[zurück]({{ '/Historie/' | relative_url }}){: .btn .btn--inverse} [weiter]({{ '/HistorieLog/' | relative_url }}){: .btn .btn--inverse}

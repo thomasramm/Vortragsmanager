@@ -1,0 +1,6 @@
+{% for group in site.data.navigation.lmenu %}
+  <a class="group" href="{{ group.url | relative_url }}"{% if page.url == group.url %} aria-current="page"{% endif %}>{{ group.title | escape }}</a>
+  {% for item in group.children %}
+    <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+  {% endfor %}
+{% endfor %}

@@ -1,10 +1,11 @@
 ---
 title: "Verwaltung > Vortragsthemen"
+permalink: /VerwaltungVortragsthemen/
 ---
 
 In diesem Bereich können Vortragsthemen geändert, auf aktiv/nicht aktiv gesetzt werden sowie neue Vorträge hinzugefügt werden.
 
-![Vorträge verwalten](images/VerwaltungVortragsthemen.png)
+![Vorträge verwalten]({{ '/images/VerwaltungVortragsthemen.png' | relative_url }})
 
 Den größten Bereich im Programm nimmt die Liste aller Vorträge ein.
 Für jeden Vortrag werden folgende Informationen angezeigt:
@@ -37,4 +38,4 @@ Auch die Option ob ein Vortrag Gültig ist wird zurückgesetzt.
 
 :	Neu hinzugefügte Vorträge werden auf "Nicht Gültig" gesetzt.
 
-[zurück](VerwaltungRedner.md){: .btn .btn--inverse}  [weiter](VerwaltungVorlagen.md){: .btn .btn--inverse}
+[zurück]({{ '/VerwaltungRedner/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/VerwaltungVorlagen/' | relative_url }}){: .btn .btn--inverse}
