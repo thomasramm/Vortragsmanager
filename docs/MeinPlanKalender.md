@@ -1,11 +1,12 @@
 ---
 title: "Mein Plan > Kalender"
+permalink: /MeinPlanKalender/
 ---
 
 Die Seite besteht aus der Jahres-Navigation in der du das aktuell betrachtete Jahr wechseln kannst und einem Jahreskalender mit allen deinen Planungen.
 Für jede Woche gibt es einen Eintrag mit dem Tag im Monat und einem Hinweis auf deine Eintragung.
 
-![Übersicht](images/MeinPlanKalender.png)
+![Übersicht]({{ '/images/MeinPlanKalender.png' | relative_url }})
 
 Eine Woche kann 4 verschiedene Stati haben. Schauen wir uns das am Beispiel des Monats Oktober an: 
 
@@ -20,7 +21,7 @@ Eine Woche kann 4 verschiedene Stati haben. Schauen wir uns das am Beispiel des 
 ### Vortragseinladung (03. Oktober)
 Bei bestehenden Vortragseinladungen wird dir der Name des Redners angezeigt. Mit einem Klick auf die Buchung werden dir weitere Details der Buchung angezeigt. 
 
-![Buchung Details](images/MeinPlanKalenderDetailanzeige.png) 
+![Buchung Details]({{ '/images/MeinPlanKalenderDetailanzeige.png' | relative_url }})
 
 Die Kontaktdaten können per klick in die Zwischenablage kopiert und in anderen Programmen eingefügt werden.
 
@@ -79,14 +80,14 @@ Im Fenster "Kalender"" können folgende Aktionen durchgeführt werden:
 
 ### Buchung verschieben (bzw. tauschen)
 Vorträge und Ereignisse können verschoben werden.
-Das verschieben geschieht über das [Kontextmenü](Konzept.md#kontextmenü) .
+Das verschieben geschieht über das [Kontextmenü]({{ '/Konzept/' | relative_url }}#kontextmenü) .
 
-![Buchung verschieben](images/MeinPlanKalenderVerschieben.png)
+![Buchung verschieben]({{ '/images/MeinPlanKalenderVerschieben.png' | relative_url }})
 
 In diesem Beispiel habe ich auf die Buchung am 29.03.2020 geklickt (meine Startbuchung). Ich wähle dann das Zieldatum aus, auf das ich diese Buchung verschieben möchte. Ist an dem Zieldatum kein Eintrag vorhanden, kann man die Änderung Speichern oder die Aktion wieder Abbrechen.
 Ist an dem Zieldatum bereits eine Buchung vorhanden, wird sie im Dialog angezeigt und man kann entscheiden ob man den bisherigen Eintrag am Zieldatum löschen oder mit dem aktuellen Ereignis tauschen möchte.
 Ist an dem Zieldatum eine Aktive Anfrage vorhanden, wird diese gelöscht.
-Nach dem bestätigen werden [Mailtexte](Konzept.md#mailtexte) an die betroffenen Redner oder Koordinatoren generiert.
+Nach dem bestätigen werden [Mailtexte]({{ '/Konzept/' | relative_url }}#mailtexte) an die betroffenen Redner oder Koordinatoren generiert.
 
 ### Buchung bearbeiten
 Vorträge und Ereignisse können nachträglich bearbeitet werden.
@@ -98,7 +99,7 @@ Du kannst den Redner und den Vortrag ändern. Es wird für diese Änderung jedoc
 Du kannst den Ereignis-Typ, den Namen des Redners sowie den Titel des Vortrags nachträglich ändern, sofern das Ereigniss alle diese Parameter unterstützt.
 
 #### Anfragen
-Man kommt hier zu dem Dialog [Antwort eintragen](#antwort-eintragen) der weiter unten beschrieben wird.
+Hier öffnest du den Dialog [Antwort eintragen]({{ '/MeinPlanAntwortEintragen/' | relative_url }}).
 
 ### Buchung löschen
 Du kannst Vorträge und Ereignisse löschen.
@@ -107,4 +108,4 @@ Beim Löschen von Vorträgen wird ein Mailtext generiert, Ereignisse werden sofo
 ### Erinnerungsmail senden
 Du kannst für eine bevorstehende Vortragseinladung eine Erinnerungsmail senden.
 
-[zurück](MeinPlan.md){: .btn .btn--inverse}  [weiter](MeinPlanRednerSuchen.md){: .btn .btn--inverse}
+[zurück]({{ '/MeinPlan/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/MeinPlanRednerSuchen/' | relative_url }}){: .btn .btn--inverse}

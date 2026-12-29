@@ -1,12 +1,13 @@
 ---
 title: "Historie > Aktivitäten"
+permalink: /Historie/
 ---
 
 Dieser Programmbereich besteht aus zwei Unterbereichen:
 
-* [Sicherungen](HistorieSicherung.md): Historische Planungsstänge
-* [Aktivitäten](HistorieLog.md): Übersicht der Programmaktivitäten.
+* [Sicherungen]({{ '/HistorieSicherung/' | relative_url }}): Historische Planungsstänge
+* [Aktivitäten]({{ '/HistorieLog/' | relative_url }}): Übersicht der Programmaktivitäten.
 
-![Aktivitäten](images/Historie.png)
+![Aktivitäten]({{ '/images/Historie.png' | relative_url }})
 
-[zurück](Einstellungen.md){: .btn .btn--inverse}  [weiter](HistorieSicherung.md){: .btn .btn--inverse}
+[zurück]({{ '/Einstellungen/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/HistorieSicherung/' | relative_url }}){: .btn .btn--inverse}

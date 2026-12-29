@@ -1,10 +1,11 @@
-﻿---
+---
 title: "Mein Plan > Redner suchen"
+permalink: /MeinPlanRednerSuchen/
 ---
 
-Eine der häufigsten Tätigkeiten ist es, nach Vorträgen und Rednern für die eigene Versammlung zu suchen. Die Suchfunktion wird über das Menü auf der Startseite, oder per [Kontextmenü](Konzept.md#Kontextmenü) in dem Fenster "Mein Plan" einer offenen Woche aufgerufen.
+Eine der häufigsten Tätigkeiten ist es, nach Vorträgen und Rednern für die eigene Versammlung zu suchen. Die Suchfunktion wird über das Menü auf der Startseite, oder per [Kontextmenü]({{ '/Konzept/' | relative_url }}#kontextmenü) in dem Fenster "Mein Plan" einer offenen Woche aufgerufen.
 
-![Redner suchen](images/MeinPlanRednerSuchen.png)
+![Redner suchen]({{ '/images/MeinPlanRednerSuchen.png' | relative_url }})
 
 Das Fenster besteht aus 3 Bereichen.
 
@@ -54,7 +55,7 @@ Die Ergebnisse werden sofort rechts unterhalb des Datumfeldes angezeigt.
 
 ### Suchergebnisse
 
-![Icon](images/MeinPlanRednerSuchen2.png)
+![Icon]({{ '/images/MeinPlanRednerSuchen2.png' | relative_url }})
 
 In diesem Beispiel wurden zwei Versammlungen gefunden, die den Suchkriterien entsprechen bzw. deren Redner den Kriterien entsprechen.
 Du musst dich nun entscheiden welche der Versammlungen du für die oben markierten Wochen nach einem oder mehreren Redner(n) angefragt werden soll.
@@ -75,4 +76,4 @@ Im Hintergrund wird die Anfrage abgespeichert, eine weitere Suche nach Rednern w
 
 Ist die Anfrage erstellt und mit jwpub.org versendet, heißt es warten bis der Koordinator sich wieder meldet. 
 
-[zurück](MeinPlanKalender.md){: .btn .btn--inverse}  [weiter](MeinPlanAntwortEintragen.md){: .btn .btn--inverse}
+[zurück]({{ '/MeinPlanKalender/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/MeinPlanAntwortEintragen/' | relative_url }}){: .btn .btn--inverse}

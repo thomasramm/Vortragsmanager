@@ -1,0 +1,5 @@
+{% for chapter in site.pages %}
+  {% if chapter.title and chapter.url != '/404.html' %}
+    <li data-text="{{ chapter.content | strip_html | normalize_whitespace | escape }}"><a href="{{ chapter.url | relative_url }}">{{ chapter.title | escape }}</a></li>
+  {% endif %}
+{% endfor %}

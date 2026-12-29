@@ -1,10 +1,11 @@
 ---
 title: "Liste ausgeben"
+permalink: /ListeAusgeben/
 ---
 
 In diesem Bereich können diverse Listen und Aushänge erzeugt werden. Das Ausgabeformat ist für alle Listen Excel (*.xlsx)
 
-![Listen ausgeben](images/ListeErstellen.png)
+![Listen ausgeben]({{ '/images/ListeErstellen.png' | relative_url }})
 
 im Bereich unten Rechts kann eingestellt werden ob die **Listen nur erstellt** - oder mit der Option **Liste nach dem erstellen öffnen** direkt im Verknüpften Programm geöffnet werden soll.
 Außerdem kann für die erste Liste "Aushang" eingestellt werden, wieviele Wochen auf dem Plan ausgegeben werden sollen.
@@ -13,7 +14,7 @@ Folgende Listen können ausgegeben werden:
 
 Aushang für die Versammlung
 :   Vorträge mit Redner, Auswärtige Einladungen sowie angabe des Vorsitzes und Lesers.
-:   In den Einstellungen kannst du für diese Liste auch ein Template angeben, das du selber durch Platzhalter individuell konfigurieren kannst. Ein Beispieltemplate (im Stil des aktuellen Aushang) wird im Programm mitgeliefert. Die möglichen Platzhalter findest du im Kapitel [Einstellungen](Einstellungen.md#aushang) unter [Aushang](Einstellungen.md#aushang)
+:   In den Einstellungen kannst du für diese Liste auch ein Template angeben, das du selber durch Platzhalter individuell konfigurieren kannst. Ein Beispieltemplate (im Stil des aktuellen Aushang) wird im Programm mitgeliefert. Die möglichen Platzhalter findest du im Kapitel [Einstellungen]({{ '/Einstellungen/' | relative_url }}#aushang) unter [Aushang]({{ '/Einstellungen/' | relative_url }}#aushang)
 
 Kontaktliste deiner Vortragsplanung
 :   Liste deiner geplanten Vorträge inkl. der Kontaktdaten der Koordinatoren und Redner (sofern gespeichert).
@@ -32,4 +33,4 @@ Liste aller gespeicherten Vortragsredner, Versammlungen und Koordinatoren
 :   Eine Liste aller Vortragsredner die im Programm eingegeben worden sind mit den hinterlegten Informationen, sowie dem Datum wann sie das letzte mal in deiner Versammlung einen Vortrag gehalten haben.
 :   Das zweite Blatt enthält die Versammlungs- und Koordinatorendaten.
 
-[zurück](MeineRedner.md){: .btn .btn--inverse}  [weiter](Verwaltung.md){: .btn .btn--inverse}
+[zurück]({{ '/MeineRedner/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/Verwaltung/' | relative_url }}){: .btn .btn--inverse}

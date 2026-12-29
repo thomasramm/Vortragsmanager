@@ -1,75 +1,9 @@
+---
+layout: null
+---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" 
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-    xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 
-    http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-    <url>
-        <loc>https://thomasramm.github.io/Vortragsmanager/</loc>
-        <lastmod>2022-02-26T22:30:00+00:00</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>1.00</priority>
-    </url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/Einstellungen/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/HistorieLog/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/HistorieSicherung/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/Index/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/Initialisierung/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/Installation/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/Kontakt/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/ListeAusgeben/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/MeineRedner/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/MeineRednerNeueAnfrage/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/MeinPlanAntwortEintragen/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/MeinPlanKalender/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/MeinPlanRednerSuchen/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/MeinPlanVorsitzUndLeser/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/Readme/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/Screenshots/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/Startseite/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/VerwaltungRedner/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/VerwaltungVersammlungen/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/VerwaltungVorlagen/</loc>
-	</url>
-	<url>
-		<loc>https://thomasramm.github.io/Vortragsmanager/VerwaltungVortragsthemen/</loc>
-	</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for chapter in site.pages %}{% if chapter.title and chapter.url != '/404.html' %}
+  <url><loc>{{ chapter.url | absolute_url | xml_escape }}</loc></url>
+{% endif %}{% endfor %}
 </urlset>

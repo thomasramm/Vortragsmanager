@@ -3,29 +3,35 @@ title: "Vortragsmanager DeLuxe 1.1"
 permalink: /
 ---
 
-Installiere den Vortragsmanager DeLuxe
-<a href="//www.microsoft.com/store/apps/9P4DT3VQLP3H?cid=storebadge&ocid=badge">
+Mit dem Vortragsmanager DeLuxe planst du die öffentlichen Vorträge deiner Versammlung und behältst die auswärtigen Termine deiner Redner im Blick.
+
+## Erste Schritte
+
+[Installiere den Vortragsmanager]({{ '/Installation/' | relative_url }}) und [richte deine Planung ein]({{ '/Initialisierung/' | relative_url }}). Du kannst das Programm auch mit Demodaten ausprobieren.
+
+<a href="https://www.microsoft.com/store/apps/9P4DT3VQLP3H?cid=storebadge&ocid=badge">
 <img src="https://developer.microsoft.com/store/badges/images/German_get-it-from-MS.png" style="width: 284px; height: 104px;"/>
 </a>
 
 
-## Neu
-Neue Oberfläche, neue Navigation
+## Neu in Version 1.1
+Auf der [Startseite]({{ '/Startseite/' | relative_url }}) findest du die neue Navigation.
 
-Programm-Style umstellbar von Dunkel auf Hell. Siehe das Kapitel [Einstellungen](Einstellungen.md)
+Zwischen heller und dunkler Oberfläche wechselst du in den [Einstellungen]({{ '/Einstellungen/' | relative_url }})
 
-Sicherungs- und Wiederherstellungsmöglichkeiten. siehe das Kapitel [Sicherung](HistorieSicherung.md)
+Wie du deine Planung sicherst und wiederherstellst, erfährst du im Kapitel [Sicherung]({{ '/HistorieSicherung/' | relative_url }})
 
 ## Vertrauen und Datenschutz
-Der Vortragsmanager steht als Open Source zur Verfügung, du kannst dir also den gesamten Quellcode anschauen um zu prüfen, das deine Daten nicht irgendwo hochgeladen werden, oder etwas gemacht wird was nicht in deinem Sinn ist.
+Der Vortragsmanager ist Open Source. Du kannst im Quellcode nachlesen, wie das Programm arbeitet. Hinweise zum [Datenschutz]({{ '/Kontakt/' | relative_url }}#datenschutz) findest du unter Kontakt.
 
-[![Quellode](https://img.shields.io/badge/Quellcode-GitHub-darkgreen?style=for-the-badge)](https://github.com/thomasramm/Vortragsmanager/)
+[![Quellcode](https://img.shields.io/badge/Quellcode-GitHub-darkgreen?style=for-the-badge)](https://github.com/thomasramm/Vortragsmanager/)
 
-Einen ersten Überblick über das Programm gebe ich in folgendem 15min Video.
-Die Oberfläche hat sich zwar inzwischen stark weiterentwickelt, die Grundlegende Bedienung ist aber immer noch sehr gut zu verstehen: 
+## Einführungsvideo
 
-{% include video id="nd0oVwxhB70" provider="youtube" %}
+In 15 Minuten zeige ich dir die grundlegende Bedienung. Die Oberfläche hat sich seit der Aufnahme verändert, die wichtigsten Arbeitsschritte sind gleich geblieben.
 
-PS: In der Titelleiste sieht man hinter dem Programmnamen den Namen der Datei in der deine Daten gespeichert werden.
+[Einführung auf YouTube ansehen](https://www.youtube.com/watch?v=nd0oVwxhB70){: .btn}
 
-[zur Installationsanleitung](Installation.md){: .btn .btn--inverse}
+**Tipp:** In der Titelleiste steht hinter dem Programmnamen, in welcher Datei deine Daten gespeichert sind.
+
+[zur Installationsanleitung]({{ '/Installation/' | relative_url }}){: .btn .btn--inverse}

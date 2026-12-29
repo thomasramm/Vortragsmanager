@@ -1,11 +1,12 @@
 ---
 title: "Initialisierung deiner Daten"
+permalink: /Initialisierung/
 ---
 
 Startest du den Vortragsmanager zum ersten mal erscheint ein Wizard der dir bei den ersten Schritten behilflich sein soll.
 Du hast 4 verschiedene Möglichkeiten wie du starten kannst.
 
- ![Wizard Auswahl](images/installation_wizard_01.png)
+ ![Wizard Auswahl]({{ '/images/installation_wizard_01.png' | relative_url }})
 
  1. Ich habe eine Vortragsmanager Datenbank die ich öffnen möchte ⇒ [hier weiter lesen](#datenbank-öffnen)
  1. Ich habe Daten von einem anderen Programm und möchte sie importieren. ⇒ [hier weiter lesen](#import-der-daten-aus-excel)
@@ -37,7 +38,7 @@ Wichtig ist dabei, das alle Spalten in der vorgegebenen Reihenfolge existieren. 
 
 ### Import der Versammlungen und Koordinatoren ###
 
-![Import der Versammlungs- und Koordinatoren Daten](images/installation_wizard_02.png){: .align-right}
+![Import der Versammlungs- und Koordinatoren Daten]({{ '/images/installation_wizard_02.png' | relative_url }}){: .align-right}
 Zuerst werden die Versammlungen und die Koordinatoren importiert. In der rechten Fensterhälfte siehst du, wie viele Versammlungen von dem Programm importiert worden sind.
 Solltest du einen Fehler gemacht haben, geh im Assistent einfach noch einmal einen Schritt zurück und wiederhole den letzten und den aktuellen Schritt noch einmal.
 
@@ -49,7 +50,7 @@ Dieser Import kann auch übersprungen werden. Die Versammlungen können auch üb
 
 <br clear="all" />
 
-![Auswahl der eigenen Versammlung](images/installation_wizard_03.png){: .align-right}
+![Auswahl der eigenen Versammlung]({{ '/images/installation_wizard_03.png' | relative_url }}){: .align-right}
 Nun siehst du alle im vorherigen Schritt importierten Versammlungen. Wähle aus den Versammlungen aus, welche dieser Versammlungen deine eigene ist.
 Bei mir ist das der Eintrag "Berlin 1".
 Sollte deine eigene Versammlung in der vorherigen Liste nicht enthalten sein, dann Deaktiviere die Box "Meine eigene Versammlung wurde ebenfalls importiert". 
@@ -57,7 +58,7 @@ In diesem Fall wird eine neue Versammlung angelegt, die du später umbenennen ka
 
 <br clear="all" />
 
-![Import der Redner](images/installation_wizard_04.png){: .align-right}
+![Import der Redner]({{ '/images/installation_wizard_04.png' | relative_url }}){: .align-right}
 Nun werden die Redner importiert. Im Rechten Bereich siehst du wieviele Redner zu den einzelnen Versammlungen importiert worden sind.
 
 In dieser Liste müssen der Name der Versammlung und der Name des Redners eingetragen sein. Alle weiteren Felder sind optional.
@@ -65,7 +66,7 @@ Ist der Name der Versammlung unbekannt, wird sie neu angelegt.
 
 <br clear="all" />
 
-![Import der Vortragsbuchungen](images/installation_wizard_05.png){: .align-right}
+![Import der Vortragsbuchungen]({{ '/images/installation_wizard_05.png' | relative_url }}){: .align-right}
 Als nächstes werden die bisherigen Vortragseinladungen importiert. Also alle Vorträge die in deiner Versammlung gehalten wurden.
 Pflichtfeld ist das Datum des Ereigniss und entweder ein Redner plus Vortragsnummer oder im Feld Vortragsthema eines der folgenden Einträge:
 * Weltzentrale (Streaming)
@@ -77,7 +78,7 @@ Pflichtfeld ist das Datum des Ereigniss und entweder ein Redner plus Vortragsnum
 
 <br clear="all" />
 
-![Import der Vortragsbuchungen](images/installation_wizard_06.png){: .align-right}
+![Import der Vortragsbuchungen]({{ '/images/installation_wizard_06.png' | relative_url }}){: .align-right}
 Als letzter Schritt werden nun die Vortragseinladungen deiner Redner in anderen Versammlungen importiert. 
 
 Die importierten Jahre werden dir zur Kontrolle wieder rechts angezeigt.
@@ -85,4 +86,4 @@ Pflichtfelder sind Datum, Rednername und Vortragsnummer.
 Alternativ kann im Feld mit dem Versammlungsname das Wort "Urlaub" eingetragen, dann wird die Woche für den Redner als "Abwesend" markiert.
 
 
-[zurück](Installation.md){: .btn .btn--inverse}  [weiter](Startseite.md){: .btn .btn--inverse}
+[zurück]({{ '/Installation/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/Startseite/' | relative_url }}){: .btn .btn--inverse}

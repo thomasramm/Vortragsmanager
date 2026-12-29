@@ -52,6 +52,7 @@ namespace Vortragsmanager
 
             //UI erstellen
             InitializeComponent();
+            ContentRendered += async (sender, args) => await News.ShowAsync(this);
             DataContext = Helper.Helper.GlobalSettings;
             Helper.Helper.GlobalSettings.RefreshTitle();
             EinstellungenPageModel.ThemeIsDark = Helper.Helper.GlobalSettings.ThemeIsDark;

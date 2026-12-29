@@ -1,8 +1,9 @@
-﻿---
+---
 title: "Startseite"
+permalink: /Startseite/
 ---
 
-![Startseite](images/Hauptseite.png)
+![Startseite]({{ '/images/Hauptseite.png' | relative_url }})
 
 Nach dem Programmstart siehst du deine Planung der nächsten 4 Wochen.
 Links, die Programmplanung deiner eigenen Versammlung.
@@ -10,7 +11,7 @@ Rechts, deine Redner die in anderen Versammlungen eingeplant sind.
 
 ## Navigation ##
 
-![Startseite](images/Navigation.png)
+![Startseite]({{ '/images/Navigation.png' | relative_url }})
 
 Das Programm ist in mehrere Hauptbereiche eingeteilt, die über das Linke Hauptmenü erreichbar sind.
 Innerhalb der Hauptbereiche kann dann wiederum über das obere Navigationsmenü zu weiteren Unter-Bereichen navigiert werden.
@@ -19,22 +20,22 @@ Die Navigation orientiert sich an der Navigation der App "Jw Library", die Ebenf
 
 ### Die Hauptbereiche ###
 
-![Navigation](images/NavigationLinks.png)
+![Navigation]({{ '/images/NavigationLinks.png' | relative_url }})
 
 Das Programm ist in folgende Hauptbereiche aufgeteilt:
 
-* [Mein Plan](MeinPlan.md): Hier planst du deine eigenen Zusammenkünfte (Vortragsredner, Kongresse, besondere Ereignisse)
-* [Vorsitz und Leser](MeinPlanVorsitzUndLeser.md): Hier können der Vorsitzende und der Leser verwaltet und ihr Einsatz geplant werden.
+* [Mein Plan]({{ '/MeinPlan/' | relative_url }}): Hier planst du deine eigenen Zusammenkünfte (Vortragsredner, Kongresse, besondere Ereignisse)
+* [Vorsitz und Leser]({{ '/MeinPlanVorsitzUndLeser/' | relative_url }}): Hier können der Vorsitzende und der Leser verwaltet und ihr Einsatz geplant werden.
 
-* [Meine Redner](MeineRedner.md): Hier Verwaltest du die Einladungen deiner Redner in anderen Versammlungen
+* [Meine Redner]({{ '/MeineRedner/' | relative_url }}): Hier Verwaltest du die Einladungen deiner Redner in anderen Versammlungen
 
-* [Listen ausgeben](ListeAusgeben.md): Diverse Listen, wie einen Aushang deiner Planung, Rednerlisten zum Austausch mit anderen Koordinatoren, etc.
+* [Listen ausgeben]({{ '/ListeAusgeben/' | relative_url }}): Diverse Listen, wie einen Aushang deiner Planung, Rednerlisten zum Austausch mit anderen Koordinatoren, etc.
 
-* [Verwaltung](Verwaltung.md): Versammlungen, Redner, Vorträge und Vorlagen werden hier gepflegt.
+* [Verwaltung]({{ '/Verwaltung/' | relative_url }}): Versammlungen, Redner, Vorträge und Vorlagen werden hier gepflegt.
 
-* [Einstellungen](Einstellungen.md): Programmeinstellungen und andere Aktionen die keinem der obigen Bereiche zugeordnet sind.
+* [Einstellungen]({{ '/Einstellungen/' | relative_url }}): Programmeinstellungen und andere Aktionen die keinem der obigen Bereiche zugeordnet sind.
 
-* [Historie](Historie.md): Änderungen Rückgängig machen und vergangene Aktivitäten (wie z.B. Mailversand an andere) ansehen.
+* [Historie]({{ '/Historie/' | relative_url }}): Änderungen Rückgängig machen und vergangene Aktivitäten (wie z.B. Mailversand an andere) ansehen.
 
 
-[zurück](Initialisierung.md){: .btn .btn--inverse}  [weiter](MeinPlan.md){: .btn .btn--inverse}
+[zurück]({{ '/Initialisierung/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/MeinPlan/' | relative_url }}){: .btn .btn--inverse}

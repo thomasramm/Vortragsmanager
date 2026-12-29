@@ -380,6 +380,7 @@ namespace Vortragsmanager.DataModels
         } = new ObservableCollection<Conregation>();
 
         public static int Version { get; set; }
+        public static string ConfirmedNewsDate { get; set; }
     }
 
     public static class TalkList

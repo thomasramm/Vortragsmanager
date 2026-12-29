@@ -1,11 +1,12 @@
 ---
 title: "Mein Plan > Vorsitz und Leser"
+permalink: /MeinPlanVorsitzUndLeser/
 ---
 
 Neben der Planung der Vortragsredner können über dieses Programm auch der Vorsitzende sowie der WT-Leser geplannt und im Aushang mit Ausgegeben werden.
 Bei der Planung werden andere Aktivitäten wie Vorträge Berücksichtigt, so dass es nicht zu Doppelbuchungen kommt.
 
-![Vorsitz und Leser](images/MeinPlanVorsitzLeser.png)
+![Vorsitz und Leser]({{ '/images/MeinPlanVorsitzLeser.png' | relative_url }})
 
 ## Einstellungen
 In den Einstellungen werden Hauptsächlich die Personen gepflegt, die die entsprechenden Aufgaben übernehmen. 
@@ -47,4 +48,4 @@ Beim Generieren der Vorschläge wird der Zeitraum seit der letzten Zuteilung (in
 ### Plan ausgeben
 Es wird der gleiche Plan (Aushang.xlsx) wie bei den Listen ausgegeben. 
 
-[zurück](MeinPlanAntwortEintragen.md){: .btn .btn--inverse}  [weiter](MeineRedner.md){: .btn .btn--inverse}
+[zurück]({{ '/MeinPlanAntwortEintragen/' | relative_url }}){: .btn .btn--inverse}  [weiter]({{ '/MeineRedner/' | relative_url }}){: .btn .btn--inverse}

@@ -1,0 +1,3 @@
+{% for item in site.data.navigation.main %}
+  <a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+{% endfor %}
