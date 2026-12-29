@@ -16,7 +16,7 @@ Vortragsmanager DeLuxe 2.0 für Windows im  [Microsoft Store](https://www.micros
 
 Vortragsmanager DeLuxe 2.0 für Android im [Play Store]() (demnächst)
 
-Vortragsmanager DeLuxe 2.0 auf Apple [per TestFlight](https://testflight.apple.com/join/XWGmX7Dp)
+Vortragsmanager DeLuxe 2.0 für Apple [per TestFlight](https://testflight.apple.com/join/XWGmX7Dp)
 
 ## Beide Versionen parallel nutzen
 
