@@ -1,4 +1,9 @@
-2026-12-25
+2026-12-31
+
+# Fehlermeldung zu abgelaufenem Lizenzschlüssel.
+Hallo, die Meldung das die Lizenz in ein paar Tagen ausläuft könnt ihr ignorieren. Ich habe wohl vergessen meinen Key im Programm zu hinterlegen. Update ist unterwegs (Prüfung und Freigabe durch Microsoft steht noch aus)
+
+-------------------------------------------------------------------------
 
 # Vortragsmanager DeLuxe 2.0 ist als Beta verfügbar!
 

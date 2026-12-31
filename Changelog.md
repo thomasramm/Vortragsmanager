@@ -1,3 +1,6 @@
+### Version 1.3.50 (31.12.2026) ###
+Fix im Programm fehlte mein Lizenzschlüssel für eine externe Bibliothek die ich benutze.
+
 ### Version 1.3.49 (25.12.2026) ###
 * Beim Programmstart zeigt der Vortragsmanager neue Nachrichten in einem Fenster an. Die erste Nachricht stellt die Beta von Vortragsmanager DeLuxe 2.0 vor und verlinkt auf den Microsoft Store und eine Umfrage zur Plattformwahl.
 * Mit „Nicht mehr anzeigen“ blendest du die aktuelle Nachricht bei künftigen Programmstarts aus. Sobald eine neue Nachricht vorliegt, erscheint das Fenster wieder.
